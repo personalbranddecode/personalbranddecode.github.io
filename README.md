@@ -1,6 +1,6 @@
-# Personal Brand Decode guide
+# Instagram Content Strategist Skill: guide
 
-The guide page for the [Personal Brand Decode Instagram skills](https://github.com/personalbranddecode/personal-brand-decode-skills), by Saud Samir.
+The guide page for the [Instagram Content Strategist Skill](https://github.com/personalbranddecode/instagram-content-strategist-skill), by Saud Samir.
 
 Live at https://personalbranddecode.github.io
 
